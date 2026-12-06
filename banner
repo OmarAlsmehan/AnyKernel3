@@ -1,10 +1,13 @@
- _   _                   _  __                    _  
-| \ | | _____   ____ _  | |/ /___ _ __ _ __   ___| | 
-|  \| |/ _ \ \ / / _` | | ' // _ \ '__| '_ \ / _ \ | 
-| |\  | (_) \ V / (_| | | . \  __/ |  | | | |  __/ | 
-|_| \_|\___/ \_/ \__,_| |_|\_\___|_|  |_| |_|\___|_| 
-                          
-compiled by : OMAR          
-Thanks to @Frax3r for the kernel 
-thanks to  @tiIt_rgb for upstream
-checkout our group:  @GalaxyA73Chat
+ #     #                      #    #
+ ##    #  ####  #    #   ##   #   #  ###### #####  #    # ###### #
+ # #   # #    # #    #  #  #  #  #   #      #    # ##   # #      #
+ #  #  # #    # #    # #    # ###    #####  #    # # #  # #####  #
+ #   # # #    # #    # ###### #  #   #      #####  #  # # #      #
+ #    ## #    #  #  #  #    # #   #  #      #   #  #   ## #      #
+ #     #  ####    ##   #    # #    # ###### #    # #    # ###### ######
+
+compiled by @OmarAlsme7an
+Thanks to @salvogiangri for Kernel source
+Thanks to @Simon1511 for aosp patches
+Thanks to @Frax3r for buildscript
+Check out our group: @GalaxyA73Chat
